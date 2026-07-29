@@ -33,6 +33,6 @@ The data + tools layer underneath casebook-driven law school teaching:
 
 ## Related
 
-- `ai-teaching-lab/exam-tools` — uses course materials for construct alignment.
+- `pennai-law/exam-tools` — uses course materials for construct alignment.
 - `Box: AI Teaching Lab/team/role-specs/05-course-materials-casebooks.md` — role spec for the workstream lead.
 - `Box: AI Teaching Lab/workstreams/05-course-materials/` — workstream home.
