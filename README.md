@@ -4,7 +4,7 @@ Structured data and tools for law school course materials — casebooks, syllabi
 
 ## Owner
 
-TBD (hire from Summer 2026 applicant pool — see `Box: AI Teaching Lab/team/role-specs/05-course-materials-casebooks.md`)
+TBD (hire from Summer 2026 applicant pool — see `Box: PCL AI Project/team/role-specs/05-course-materials-casebooks.md`)
 
 ## Status
 
@@ -34,5 +34,5 @@ The data + tools layer underneath casebook-driven law school teaching:
 ## Related
 
 - `pennai-law/exam-tools` — uses course materials for construct alignment.
-- `Box: AI Teaching Lab/team/role-specs/05-course-materials-casebooks.md` — role spec for the workstream lead.
-- `Box: AI Teaching Lab/workstreams/05-course-materials/` — workstream home.
+- `Box: PCL AI Project/team/role-specs/05-course-materials-casebooks.md` — role spec for the workstream lead.
+- `Box: PCL AI Project/workstreams/05-course-materials/` — workstream home.
